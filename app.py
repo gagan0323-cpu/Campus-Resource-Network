@@ -1,0 +1,17 @@
+from flask import Flask
+
+app = Flask(__name__)
+
+ROOMS = [
+    {"id": 1, "name": "Study Room 1", "location": "Library", "capacity": 4, "features": ["whiteboard"]},
+    {"id": 2, "name": "Lab 204", "location": "IT Block", "capacity": 30, "features": ["computers", "projector"]},
+    {"id": 3, "name": "Classroom 101", "location": "Main Block", "capacity": 60, "features": ["projector"]},
+]
+
+@app.route("/")
+def home():
+    return "Campus Resource Network is running!"
+
+@app.route("/api/rooms")
+def list_rooms():
+    return {"rooms": ROOMS}
