@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Campus Resource Network campus and graduation cap logo</title>
+  <path d="M8 73c3 18 25 23 48 13 20-9 34-27 31-42" fill="none" stroke="#0b2254" stroke-width="5" stroke-linecap="round"/>
+  <path d="M9 74c4 13 17 17 31 15" fill="none" stroke="#11b8aa" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="9" cy="72" r="6" fill="#11b8aa"/>
+  <circle cx="68" cy="18" r="7" fill="#11b8aa"/>
+  <path d="M25 49 50 37l25 12v5H25z" fill="#0b2254"/>
+  <path d="M29 57h42v24H29z" fill="#0b2254"/>
+  <path d="M25 82h50v5H25z" fill="#0b2254"/>
+  <path d="M38 59v22m12-22v22m12-22v22" stroke="#fff" stroke-width="4"/>
+  <path d="M19 25 51 10l31 15-31 15z" fill="#0b2254"/>
+  <path d="m27 29 24 11 24-11" fill="none" stroke="#0b2254" stroke-width="3"/>
+  <path d="M81 25v13" stroke="#0b2254" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M78 38h6l-1 8h-4z" fill="#0b2254"/>
+</svg>

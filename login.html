@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7fb">
+  <title>Sign in | Campus Resource Network</title>
+  <link rel="icon" type="image/svg+xml" href="campus-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-showcase" aria-label="CampusLink introduction">
+      <a class="brand login-brand" href="index.html">
+        <img class="brand-logo" src="campus-logo.svg" alt="">
+        <span class="brand-copy"><strong>Campus<br><span>Resource</span><br>Network</strong></span>
+      </a>
+      <div class="showcase-copy">
+        <span class="showcase-kicker"><i></i> YOUR CAMPUS, CONNECTED</span>
+        <h1>Make space for<br>what <span>matters.</span></h1>
+        <p>Find your people, your place, and your next great idea. Campus life has a home.</p>
+        <div class="showcase-people"><div class="avatar-stack"><span>👩🏻</span><span>👨🏽</span><span>👩🏾</span><span>👨🏻</span></div><span><strong>One campus.</strong> Lots of ways to thrive.</span></div>
+      </div>
+      <div class="login-art" aria-hidden="true"><div class="login-orbit orbit-left"></div><div class="login-orbit orbit-right"></div><div class="login-orb"><span>✿</span></div><div class="login-art-chip chip-top">✦ &nbsp;find your flow</div><div class="login-art-chip chip-bottom">📍 &nbsp;right here on campus</div><span class="login-star star-one">✳</span><span class="login-star star-two">✦</span></div>
+      <div class="showcase-footer">A little more connected, every day <span>✳</span></div>
+    </section>
+
+    <section class="login-main">
+      <div class="login-card">
+        <a class="mobile-brand brand" href="index.html"><img class="brand-logo" src="campus-logo.svg" alt=""><span class="brand-copy"><strong>Campus<br><span>Resource</span><br>Network</strong></span></a>
+        <div class="login-heading"><div class="login-heading-icon" id="auth-heading-icon">✦</div><div class="section-kicker">YOUR CAMPUS IS WAITING</div><h2 id="auth-title">Welcome back!</h2><p id="auth-description">Sign in and pick up right where you left off.</p></div>
+        <form id="auth-form" class="auth-form" novalidate>
+          <label class="auth-field" id="name-field" hidden>Your name<input type="text" id="auth-name" name="name" autocomplete="name" placeholder="e.g. Taylor Morgan"></label>
+          <label class="auth-field" id="email-field">Campus email<input type="email" id="auth-email" name="email" autocomplete="email" placeholder="you@campus.edu" required></label>
+          <label class="auth-field" id="password-field">Password<span class="password-wrap"><input type="password" id="auth-password" name="password" autocomplete="current-password" placeholder="Enter your password" required><button class="password-toggle" type="button" id="password-toggle" aria-label="Show password">Show</button></span></label>
+          <label class="auth-field role-field" id="role-field">I’m here as<select id="auth-role" name="role"><option value="student">🎓 &nbsp;Student</option><option value="teacher">📚 &nbsp;Teacher</option><option value="admin">⚡ &nbsp;Administrator</option></select><span class="auth-select-chevron">⌄</span></label>
+          <div class="forgot-row" id="forgot-row"><label class="remember-option"><input type="checkbox" id="remember-me"> Remember me</label><button type="button" class="auth-text-button" data-auth-mode="reset">Forgot password?</button></div>
+          <button class="auth-submit" id="auth-submit" type="submit">Sign in <span>→</span></button>
+          <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+        </form>
+        <div class="auth-divider"><span></span>NEW AROUND HERE?<span></span></div>
+        <button type="button" class="create-account-button" id="create-account-button" data-auth-mode="signup">Create your campus account <span>↗</span></button>
+        <button type="button" class="back-signin-button" data-auth-mode="signin" hidden>← Back to sign in</button>
+        <p class="auth-demo-note"><span>✳</span> Demo frontend. Accounts and passwords are not checked or saved.</p>
+      </div>
+      <footer class="login-footer"><a href="mailto:help@campuslink.edu">Need help?</a><span>Campus Resource Network <span>✿</span></span></footer>
+    </section>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>

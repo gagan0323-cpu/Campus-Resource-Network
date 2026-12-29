@@ -1,6 +1,7 @@
-from flask import Flask
+from flask import Flask, send_from_directory
 
-app = Flask(__name__)
+# Serve the HTML, CSS, and JavaScript files kept beside this Flask entry point.
+app = Flask(__name__, static_folder=".", static_url_path="")
 
 ROOMS = [
     {"id": 1, "name": "Study Room 1", "location": "Library", "capacity": 4, "features": ["whiteboard"]},
@@ -12,8 +13,13 @@ ROOMS = [
 
 @app.route("/")
 def home():
-    return "Campus Resource Network is running!"
+    return send_from_directory(app.root_path, "index.html")
+
 
 @app.route("/api/rooms")
 def list_rooms():
     return {"rooms": ROOMS}
+
+
+if __name__ == "__main__":
+    app.run(debug=True)

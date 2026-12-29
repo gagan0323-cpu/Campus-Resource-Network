@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7fb">
+  <title>Campus Resource Network | Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="campus-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="brand.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Campus Resource Network home">
+        <img class="brand-logo" src="campus-logo.svg" alt="">
+        <span class="brand-copy"><strong>Campus<br><span>Resource</span><br>Network</strong></span>
+      </a>
+      <div class="workspace-label">WORKSPACE <span class="live-dot"></span></div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#dashboard" data-nav="dashboard"><span class="nav-icon">▦</span>Dashboard</a>
+        <a class="nav-link" href="#rooms" data-nav="rooms"><span class="nav-icon">⌂</span>Find a room<span class="nav-count">12</span></a>
+        <a class="nav-link" href="#bookings" data-nav="bookings"><span class="nav-icon">▣</span>My bookings</a>
+        <a class="nav-link admin-only" href="#people" data-nav="people"><span class="nav-icon">♙</span>People &amp; roles</a>
+        <a class="nav-link" href="#calendar" data-nav="calendar"><span class="nav-icon">▦</span>Campus calendar</a>
+        <a class="nav-link" href="mailto:help@campuslink.edu"><span class="nav-icon">✳</span>Help &amp; support</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-spark">✳</span><strong>Need a hand?</strong><p>Our campus team is here for you.</p><a href="mailto:help@campuslink.edu">Get support <span>↗</span></a></div>
+        <div class="profile-mini"><span class="avatar avatar-purple" id="side-avatar">TM</span><span class="profile-text"><strong id="side-name">Taylor Morgan</strong><small id="side-role">Student account</small></span><a class="sign-out-link" href="login.html" aria-label="Sign out">↗</a></div>
+      </div>
+    </aside>
+
+    <main class="main-area" id="dashboard">
+      <header class="topbar">
+        <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb">Campus <span>/</span> <strong>Dashboard</strong></div>
+        <div class="top-actions"><span class="date-pill"><span>◷</span> <span id="today-label"></span></span><button class="icon-button bell-button" aria-label="Notifications">♧<i></i></button><button class="top-profile" aria-label="Your profile"><span class="avatar avatar-purple" id="top-avatar">TM</span><span class="top-profile-copy"><strong id="top-name">Taylor Morgan</strong><small id="top-role">Student</small></span><span class="chevron">⌄</span></button></div>
+      </header>
+
+      <section class="page-content">
+        <div class="welcome-row"><div><div class="eyebrow"><span class="sun-icon">✳</span> YOUR CAMPUS, ONE PLACE</div><h1 id="welcome-title">Hey Taylor, <span>good morning!</span> ☀️</h1><p class="welcome-subtitle" id="welcome-subtitle">A good day to find your focus. What are we looking for?</p></div><label class="role-select-wrap"><span>VIEW AS</span><select id="role-select" aria-label="Choose dashboard role"><option value="student">🎓 &nbsp;Student</option><option value="teacher">📚 &nbsp;Teacher</option><option value="admin">⚡ &nbsp;Administrator</option></select><span class="select-chevron">⌄</span></label></div>
+
+        <section class="hero-card"><div class="hero-content"><div class="hero-tag"><span>✦</span> YOUR CAMPUS, YOUR SPACE</div><h2 id="hero-title">Make room for <span>great ideas.</span></h2><p id="hero-copy">Find your next study spot, book a space for your group, and keep your campus day in flow.</p><a class="hero-button" href="#rooms" data-go="rooms"><span>⌕</span> Find your perfect space <span class="button-arrow">↗</span></a><div class="hero-trust"><div class="avatar-stack"><span>👩🏻</span><span>👨🏽</span><span>👩🏾</span><span>👨🏻</span></div><span><strong>1,200+</strong> students found their spot this week</span></div></div><div class="hero-art" aria-hidden="true"><div class="art-sun"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-spark spark-a">✳</div><div class="art-spark spark-b">✦</div><div class="art-window"><div class="window-top"><i></i><i></i><i></i><span></span></div><div class="window-content"><div class="window-calendar"><b>YOUR WEEK</b><span>MON&nbsp;&nbsp; TUE&nbsp;&nbsp; WED&nbsp;&nbsp; THU&nbsp;&nbsp; FRI</span><div class="calendar-dots"><i></i><i></i><i></i><i></i><i></i></div></div><div class="window-room"><div class="room-icon">✿</div><div><strong>Study room 04</strong><small>Library · 4 seats</small></div><span class="room-bookmark">♡</span></div><div class="window-chips"><span>Available now</span><span>✦ 4.9</span></div></div></div><div class="art-sticker sticker-top"><span>✦</span> little wins, every day</div><div class="art-sticker sticker-bottom">📍 &nbsp;YOUR CAMPUS</div></div><span class="hero-decoration decoration-one">✳</span><span class="hero-decoration decoration-two">✦</span></section>
+
+        <div class="section-heading stats-heading"><div><div class="section-kicker">A LITTLE CAMPUS SNAPSHOT</div><h2>Your day, at a glance <span>✦</span></h2></div><a class="text-link" href="#bookings" data-go="bookings">See all activity <span>→</span></a></div>
+        <section class="stats-grid" id="people" aria-label="Campus activity summary"><article class="stat-card stat-lilac"><div class="stat-top"><span class="stat-icon">▣</span><span class="stat-change">THIS WEEK ↗</span></div><div class="stat-number" id="stat-bookings">03</div><div class="stat-label">Upcoming bookings</div><div class="stat-foot"><span class="mini-avatars"><i>👩🏻</i><i>👨🏽</i></span>Spaces saved for you</div><span class="stat-decoration">03</span></article><article class="stat-card stat-peach"><div class="stat-top"><span class="stat-icon">⌂</span><span class="stat-change">RIGHT NOW ↗</span></div><div class="stat-number" id="stat-spaces">12</div><div class="stat-label">Spaces available</div><div class="stat-foot"><span class="availability-dot"></span>Across campus today</div><span class="stat-decoration">⌂</span></article><article class="stat-card stat-mint"><div class="stat-top"><span class="stat-icon">♙</span><span class="stat-change">CAMPUS WIDE ↗</span></div><div class="stat-number" id="stat-people">1.2k</div><div class="stat-label" id="stat-people-label">Students on campus</div><div class="stat-foot"><span class="sparkle">✳</span>Making today count</div><span class="stat-decoration">✳</span></article><article class="stat-card stat-blue"><div class="stat-top"><span class="stat-icon">▦</span><span class="stat-change">THIS MONTH ↗</span></div><div class="stat-number">08</div><div class="stat-label">Campus events</div><div class="stat-foot"><span class="event-dash"></span>Something to look forward to</div><span class="stat-decoration">✦</span></article></section>
+
+        <div class="content-grid"><section class="panel rooms-panel" id="rooms"><div class="panel-heading"><div><div class="section-kicker">A SPACE WITH YOUR NAME ON IT</div><h2>Find your kind of place <span>🌈</span></h2></div><a href="#rooms" class="text-link" id="all-rooms-link">All spaces <span>→</span></a></div><div class="filter-row"><label class="search-box"><span>⌕</span><input type="search" id="room-search" placeholder="Search by name, building..." aria-label="Search rooms"></label><label class="filter-select"><select id="quiet"><option value="">All spaces</option><option value="yes">Quiet spaces</option></select><span>⌄</span></label><label class="filter-select"><select id="people"><option value="1">Any group size</option><option value="4">4+ people</option><option value="6">6+ people</option><option value="10">10+ people</option></select><span>⌄</span></label><button class="filter-button" id="filter-reset" aria-label="Reset filters">↺</button></div><p class="room-status" id="status" aria-live="polite"></p><ul class="room-grid" id="room-list"></ul></section>
+
+        <aside class="right-column"><section class="panel schedule-panel" id="bookings"><div class="panel-heading"><div><div class="section-kicker">LOOKING AHEAD</div><h2>Coming up <span>🗓️</span></h2></div><button class="dots-button" aria-label="More schedule options">•••</button></div><div class="schedule-date"><span class="today-dot"></span> YOUR NEXT FEW DAYS <span class="schedule-week">THIS WEEK</span></div><div class="booking-list" id="booking-list"><article class="booking-item"><span class="booking-date date-purple"><b>12</b><small>JUN</small></span><span class="booking-detail"><strong>Group study sesh <span>✦</span></strong><small>📍 &nbsp;Library · Study room 04</small><small>◷ &nbsp;10:30 AM – 12:00 PM</small></span><button class="booking-more" aria-label="Booking options">···</button></article><article class="booking-item"><span class="booking-date date-orange"><b>13</b><small>JUN</small></span><span class="booking-detail"><strong>Project brainstorm <span>✿</span></strong><small>📍 &nbsp;Innovation Hub · Studio B</small><small>◷ &nbsp;2:00 PM – 3:30 PM</small></span><button class="booking-more" aria-label="Booking options">···</button></article><article class="booking-item"><span class="booking-date date-green"><b>15</b><small>JUN</small></span><span class="booking-detail"><strong>Quiet time, finally <span>☁</span></strong><small>📍 &nbsp;Main Library · Focus nook 2</small><small>◷ &nbsp;9:00 AM – 10:00 AM</small></span><button class="booking-more" aria-label="Booking options">···</button></article></div><a class="schedule-footer" href="#bookings" data-go="bookings">Full campus calendar <span>↗</span></a></section><section class="tip-card"><div class="tip-title"><span>✳ A LITTLE TIP</span><span class="tip-badge">GOOD TO KNOW</span></div><h3>A little flexibility goes a <span>long way.</span> 🌼</h3><p>Try booking just outside peak hours to find your favorite study spot all to yourself.</p><div class="tip-graphic" aria-hidden="true"><span>✦</span><span>☺</span><span>✿</span></div></section></aside></div><footer class="page-footer"><span>Made for campus life <span>✿</span></span><span>Questions? <a href="mailto:help@campuslink.edu">We're here to help.</a></span></footer>
+      </section>
+    </main>
+  </div>
+  <script src="rooms.js"></script>
+</body>
+</html>

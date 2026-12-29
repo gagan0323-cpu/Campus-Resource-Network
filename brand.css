@@ -1,0 +1,35 @@
+.brand-logo {
+  display: block;
+  width: 45px;
+  height: 45px;
+  flex: none;
+  object-fit: contain;
+}
+
+.brand-copy strong {
+  color: #102956;
+  font-size: 12px;
+  letter-spacing: -.25px;
+  line-height: 1.08;
+}
+
+.brand-copy strong span {
+  color: #10afa4;
+}
+
+.login-brand .brand-copy strong {
+  color: #fff;
+}
+
+.login-brand .brand-copy strong span {
+  color: #25d0c1;
+}
+
+.profile-mini .sign-out-link {
+  color: #807b89;
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .brand-logo { width: 42px; height: 42px; }
+}
